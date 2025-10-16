@@ -1,0 +1,8 @@
+1760323643275|158|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|     drop table if exists member|     drop table if exists member
+1760323643433|143|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|     create table member (         id bigint not null auto_increment,         username varchar(255),         primary key (id)     ) engine=InnoDB|     create table member (         id bigint not null auto_increment,         username varchar(255),         primary key (id)     ) engine=InnoDB
+1760323645711|46|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|insert into member (username) values (?)|insert into member (username) values ('rido')
+1760323645893|40|rollback|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop||
+1760323734343|147|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|     drop table if exists member|     drop table if exists member
+1760323734519|163|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|     create table member (         id bigint not null auto_increment,         username varchar(255),         primary key (id)     ) engine=InnoDB|     create table member (         id bigint not null auto_increment,         username varchar(255),         primary key (id)     ) engine=InnoDB
+1760323736913|56|statement|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop|insert into member (username) values (?)|insert into member (username) values ('rido')
+1760323737173|95|rollback|connection 0|url jdbc:p6spy:mysql://ridoshop.mysql.database.azure.com/ridoshop||
